@@ -194,7 +194,7 @@ These pairs 'touch'; they aren't 'the same.' The bill's rights concern services 
 - **A place to receive proposals on direction.** Since the docs repository has a rule against publishing open questions and unannounced plans, a separate place to receive proposals on principles and direction (a proposals repository, an issue label, or Discussions) would let outsiders contribute too. For a team building decentralized infrastructure, keeping the direction-setting process open would also suit the philosophy well.
 - **A stakeholder rights document.** A document setting out, for customers, model creators and GPU providers each, what they can expect and what can't yet be promised. It would gather onto a single page what TrueOpen's inner documents already do well.
 
-I've opened an issue in a TrueOpen repository proposing the first of these [issue link].
+I've opened an issue in a TrueOpen repository proposing the first of these (https://github.com/TrueOpen/docs/issues/7).
 
 ---
 
